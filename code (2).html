@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penyakit Anemia - Informasi Kesehatan Edukatif</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #fff5f7; /* Latar belakang putih lembut dengan sentuhan merah muda */
+            color: #333; 
+            line-height: 1.6; 
+        }
+        header { 
+            background-color: #ffb3ba; /* Merah muda lembut */
+            color: white; 
+            text-align: center; 
+            padding: 40px 20px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+        }
+        h1 { margin: 0; font-size: 2.5em; }
+        h2 { color: #d63384; /* Merah muda gelap untuk judul */ margin-top: 30px; }
+        section { 
+            margin: 20px auto; 
+            max-width: 1200px; 
+            padding: 20px; 
+            background-color: white; 
+            border-radius: 10px; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+            margin-bottom: 30px; 
+        }
+        ul { list-style-type: disc; margin-left: 20px; }
+        .visual { text-align: center; margin: 20px 0; }
+        .visual img { max-width: 100%; height: auto; border-radius: 10px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        table th { background-color: #ffb3ba; color: white; }
+        .infografik { display: flex; justify-content: space-around; flex-wrap: wrap; }
+        .infografik-item { 
+            background-color: #fff; 
+            border: 2px solid #ffb3ba; 
+            border-radius: 10px; 
+            padding: 15px; 
+            margin: 10px; 
+            width: 200px; 
+            text-align: center; 
+            transition: transform 0.3s, box-shadow 0.3s; 
+            cursor: pointer; 
+        }
+        .infografik-item:hover { 
+            transform: scale(1.05); 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2); 
+            background-color: #ffe4e6; 
+        }
+        .infografik-item h3 { margin: 0; color: #d63384; }
+        .infografik-item p { display: none; }
+        .infografik-item:hover p { display: block; }
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background-color: #ffb3ba; 
+            color: white; 
+            margin-top: 40px; 
+        }
+        @media (max-width: 768px) { 
+            .infografik { flex-direction: column; align-items: center; } 
+            h1 { font-size: 2em; } 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Penyakit Anemia</h1>
+        <p>Informasi Edukatif tentang Anemia: Definisi, Penyebab, Gejala, Jenis, Dampak, dan Pencegahan</p>
+    </header>
+
+    <section id="definisi">
+        <h2>Definisi Anemia</h2>
+        <p>Anemia adalah kondisi medis di mana tubuh kekurangan sel darah merah yang sehat atau hemoglobin (protein yang membawa oksigen) dalam jumlah cukup. Hal ini menyebabkan darah tidak mampu membawa oksigen ke seluruh tubuh secara efektif, sehingga menyebabkan kelelahan dan gejala lainnya. Anemia bukan penyakit itu sendiri, melainkan gejala dari masalah kesehatan lainnya.</p>
+        <div class="visual">
+            <img src="https://via.placeholder.com/600x300/ffb3ba/ffffff?text=Ilustrasi+Sel+Darah+Merah" alt="Ilustrasi Sel Darah Merah">
+            <p><em>Gambar ilustrasi sel darah merah yang sehat vs. anemia.</em></p>
+        </div>
+    </section>
+
+    <section id="penyebab">
+        <h2>Penyebab Anemia</h2>
+        <p>Anemia dapat disebabkan oleh berbagai faktor, termasuk:</p>
+        <ul>
+            <li>Kekurangan nutrisi, seperti zat besi, vitamin B12, atau asam folat</li>
+            <li>Kehilangan darah akibat menstruasi berat, luka, atau operasi</li>
+            <li>Penyakit kronis seperti penyakit ginjal atau kanker</li>
+            <li>Kelainan genetik, seperti anemia sel sabit</li>
+            <li>Infeksi atau gangguan sumsum tulang</li>
+        </ul>
+    </section>
+
+    <section id="gejala">
+        <h2>Gejala Anemia</h2>
+        <p>Gejala anemia bervariasi tergantung tingkat keparahannya, tetapi umumnya meliputi:</p>
+        <ul>
+            <li>Kelelahan dan kelemahan</li>
+            <li>Pusing atau pusing kepala</li>
+            <li>Kulit pucat atau kekuningan</li>
+            <li>Sesak napas</li>
+            <li>Detak jantung cepat</li>
+            <li>Rambut rontok atau kuku rapuh</li>
+        </ul>
+    </section>
+
+    <section id="jenis-jenis">
+        <h2>Jenis-Jenis Anemia</h2>
+        <p>Anemia diklasifikasikan berdasarkan penyebabnya:</p>
+        <ul>
+            <li><strong>Anemia Defisiensi Zat Besi:</strong> Akibat kurang zat besi.</li>
+            <li><strong>Anemia Defisiensi Vitamin B12:</strong> Kurang vitamin B12, sering terkait diet vegetarian.</li>
+            <li><strong>Anemia Aplastik:</strong> Sumsum tulang tidak memproduksi sel darah cukup.</li>
+            <li><strong>Anemia Sel Sabit:</strong> Kelainan genetik yang mempengaruhi bentuk sel darah.</li>
+            <li><strong>Anemia Hemolitik:</strong> Sel darah merah hancur lebih cepat dari biasanya.</li>
+        </ul>
+    </section>
+
+    <section id="dampak">
+        <h2>Dampak Anemia</h2>
+        <p>Jika tidak diobati, anemia dapat menyebabkan:</p>
+        <ul>
+            <li>Kelelahan kronis yang mempengaruhi produktivitas</li>
+            <li>Masalah jantung seperti aritmia atau gagal jantung</li>
+            <li>Kesulitan konsentrasi dan masalah kognitif</li>
+            <li>Pada anak-anak: Gangguan pertumbuhan dan perkembangan</li>
+            <li>Pada wanita hamil: Risiko komplikasi kehamilan</li>
+        </ul>
+    </section>
+
+    <section id="pencegahan">
+        <h2>Cara Pencegahan Anemia</h2>
+        <p>Pencegahan anemia melibatkan pola hidup sehat:</p>
+        <ul>
+            <li>Konsumsi makanan seimbang kaya zat besi dan vitamin (lihat infografik di bawah).</li>
+            <li>Rutin memeriksakan kesehatan dan tes darah.</li>
+            <li>Hindari kehilangan darah berlebihan, seperti melalui donor darah teratur jika sehat.</li>
+            <li>Untuk wanita: Perhatikan asupan zat besi selama menstruasi.</li>
+        </ul>
+        <div class="visual">
+            <img src="https://via.placeholder.com/600x400/ffb3ba/ffffff?text=Tumpeng+Gizi+Seimbang" alt="Tumpeng Gizi Seimbang">
+            <p><em>Tumpeng gizi seimbang: Simbol piramida nutrisi Indonesia, menekankan keseimbangan karbohidrat, protein, lemak, vitamin, dan mineral.</em></p>
+        </div>
+        <h3>Tabel Kandungan Gizi Makanan Kaya Zat Besi</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Makanan</th>
+                    <th>Kandungan Zat Besi (mg per 100g)</th>
+                    <th>Manfaat Tambahan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Daging Sapi</td>
+                    <td>2.6</td>
+                    <td>Sumber protein tinggi</td>
+                </tr>
+                <tr>
+                    <td>Bayam</td>
+                    <td>2.7</td>
+                    <td>Kaya vitamin A dan K</td>
+                </tr>
+                <tr>
+                    <td>Kacang Merah</td>
+                    <td>6.7</td>
+                    <td>Sumber serat dan protein nabati</td>
+                </tr>
+                <tr>
+                    <td>Tuna</td>
+                    <td>0.8</td>
+                    <td>Kaya omega-3</td>
+                </tr>
+            </tbody>
+        </table>
+        <h3>Infografik Interaktif: Sumber Zat Besi dan Vitamin</h3>
+        <div class="infografik">
+            <div class="infografik-item">
+                <h3>Zat Besi</h3>
+                <p>Daging merah, kacang-kacangan, sayuran hijau. Tingkatkan asupan untuk mencegah anemia defisiensi zat besi.</p>
+            </div>
+            <div class="infografik-item">
+                <h3>Vitamin B12</h3>
+                <p>Daging, telur, susu. Penting untuk produksi sel darah merah.</p>
+            </div>
+            <div class="infografik-item">
+                <h3>Asam Folat</h3>
+                <p>Sayuran hijau, buah-buahan. Dukung pembentukan DNA dan sel darah.</p>
+            </div>
+            <div class="infografik-item">
+                <h3>Vitamin C</h3>
+                <p>Jeruk, stroberi. Bantu penyerapan zat besi.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Sumber informasi: Pengetahuan medis umum dari WHO dan sumber kesehatan terpercaya. Untuk diagnosis atau pengobatan, konsultasikan dokter.</p>
+        <p>&copy; 2023 Website Anemia Edukatif. Dibuat dengan AI.</p>
+    </footer>
+</body>
+</html>
